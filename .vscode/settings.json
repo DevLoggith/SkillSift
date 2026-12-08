@@ -1,0 +1,10 @@
+{
+  "biome.lsp.bin": "./frontend/node_modules/@biomejs/biome/bin/biome",
+  "editor.defaultFormatter": "biomejs.biome",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  }
+}
