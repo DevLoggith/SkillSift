@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createBrowserRouter } from "react-router";
 import RootLayout from "../components/RootLayout";
 import About from "../pages/About";
 import Charts from "../pages/Charts";
