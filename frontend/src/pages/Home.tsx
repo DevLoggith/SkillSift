@@ -1,3 +1,5 @@
+import SearchCard from "../components/SearchCard";
+
 function Home() {
   return (
     <>
@@ -10,6 +12,7 @@ function Home() {
         job postings and return to you a complete list - and graphs - of the most in demand skills
         and technologies for your chosen job.{" "}
       </p>
+      <SearchCard />
     </>
   );
 }

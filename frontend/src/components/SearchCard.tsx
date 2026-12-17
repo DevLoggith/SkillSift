@@ -24,7 +24,7 @@ function SearchCard() {
           autoComplete="address-line1"
           placeholder="Enter a location"
         />
-        <button type="submit"></button>
+        <button type="submit">Submit</button>
       </form>
     </div>
   );
